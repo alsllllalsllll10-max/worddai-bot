@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+memory.db
+memory.db-journal
+service-account.json
+railway_env.txt
+railway_env.txt
+log.txt
+*.log
+test_*.ts
+check_*.ts
+debug_*.ts
+broadcast.ts
+send_*.ts
+wipe_*.ts
